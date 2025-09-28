@@ -32,6 +32,11 @@
       max-width: 400px;
       width: 100%;
     }
+    .logo {
+      width: 50px; 
+      height: 50px; 
+      margin-right: 12px;
+    }
   </style>
 </head>
 
@@ -41,8 +46,16 @@
       <!-- Left Section -->
       <div class="col-md-6 left-section">
         <div>
-          <h3 class="fw-bold">EECE Components</h3>
-          <p class="text-muted">Find, compare, reserve</p>
+          <!-- Logo + Title Row -->
+          <div class="d-flex align-items-center mb-3">
+            <img src="/Users/jacqueline/Documents/Industrial Engineering/Third Year/Semester 2/BFB321/loginpage/loginpage/component_compass.jpeg" alt="EECE Logo" class="logo">
+            <div>
+              <h3 class="fw-bold mb-0">EECE Components</h3>
+              <p class="text-muted mb-0">Find, compare, reserve</p>
+            </div>
+          </div>
+
+          <!-- Rest of left content -->
           <h2 class="fw-bold mb-4">One place for all your ICs</h2>
           <p>Stop tab-hopping. See availability across suppliers, compare prices, and reserve components in one spot.</p>
           <ul class="text-muted">
